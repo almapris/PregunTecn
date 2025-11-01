@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Paleta “Minimal Tech” -->
+    <!-- 1 Fondo general -->
+    <color name="surface_light">#F5F7FA</color>
+
+    <!-- 2 Color principal (Azul petróleo) -->
+    <color name="blue_primary">#0A84FF</color>
+    <color name="blue_primary_container">#D6E9FF</color>
+
+    <!-- 4 Complemento (Gris azulado) como secundario -->
+    <color name="green_secondary">#5F6C7B</color>
+    <color name="green_secondary_container">#D8DEE6</color>
+
+    <!-- 5 Correcto (Verde esmeralda) como acento/terciario opcional -->
+    <color name="yellow_tertiary">#2ECC71</color>
+    <color name="yellow_tertiary_container">#CFF4DF</color>
+    <color name="teal_accent">#2ECC71</color>
+
+    <!-- Contrastes -->
+    <color name="on_primary">#FFFFFF</color>
+    <color name="on_secondary">#FFFFFF</color>
+    <color name="on_tertiary">#FFFFFF</color>
+    <!-- 3 Texto principal -->
+    <color name="on_surface">#2D3436</color>
+
+    <!-- Estados -->
+    <color name="success">#2ECC71</color>
+    <color name="error">#E74C3C</color>
+</resources>

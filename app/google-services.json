@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "197240570745",
+    "project_id": "preguntecn",
+    "storage_bucket": "preguntecn.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:197240570745:android:a9412c4674a2975b6665a8",
+        "android_client_info": {
+          "package_name": "com.alma.preguntecn"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCLKJfiAOcklU9HthjCBgZ1njAVFBrO9GU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:197240570745:android:101059fc6f95f5726665a8",
+        "android_client_info": {
+          "package_name": "com.example.preguntecn"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCLKJfiAOcklU9HthjCBgZ1njAVFBrO9GU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PregunTecn – Vista previa de UI</title>
+  <style>
+    :root {
+      /* Minimal Tech – Dark */
+      --blue-primary: #0A84FF;
+      --blue-on-primary: #FFFFFF;
+      --blue-primary-container: #0A386B;
+      --blue-on-primary-container: #FFFFFF;
+      --green-primary: #5F6C7B; /* secundario */
+      --green-on-primary: #FFFFFF;
+      --green-primary-container: #2B333B;
+      --green-on-primary-container: #F5F7FA;
+      --yellow-accent: #2ECC71; /* correcto */
+      --yellow-on-accent: #000000;
+      --surface: #0F1418; /* fondo oscuro */
+      --on-surface: #F5F7FA; /* texto claro */
+      --error: #E74C3C; /* incorrecto */
+      --on-error: #FFFFFF;
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+      color: var(--on-surface);
+      background: var(--surface);
+      min-height: 100vh;
+    }
+
+    .wrap {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 24px;
+    }
+
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      color: var(--blue-on-primary);
+    }
+    header h1 { margin: 0; font-size: 24px; }
+    header .badge { background: var(--yellow-accent); color: var(--yellow-on-accent); padding: 6px 10px; border-radius: 999px; font-weight: 600; }
+
+    .card {
+      background: #12181F;
+      border: 1px solid rgba(0,0,0,0.08);
+      border-radius: 16px;
+      padding: 20px;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.12);
+      margin-top: 20px;
+    }
+    .card h2 { margin-top: 0; }
+    .row { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+    @media (max-width: 768px) { .row { grid-template-columns: 1fr; } }
+
+    .btn {
+      display: inline-block;
+      padding: 12px 16px;
+      border-radius: 12px;
+      font-weight: 600;
+      text-decoration: none;
+      border: 1px solid transparent;
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+    .btn:hover { transform: translateY(-1px); box-shadow: 0 6px 14px rgba(0,0,0,0.15); }
+    .btn-filled { background: var(--blue-primary); color: var(--blue-on-primary); }
+    .btn-tonal { background: var(--blue-primary-container); color: var(--blue-on-primary-container); }
+    .btn-outlined { background: transparent; color: var(--blue-primary); border-color: var(--blue-primary); }
+
+    .palette { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
+    .chip { border-radius: 10px; overflow: hidden; border: 1px solid rgba(0,0,0,0.12); }
+    .chip .swatch { width: 120px; height: 50px; }
+    .chip .label { padding: 6px 10px; font-size: 12px; background: #fff; }
+
+    .question {
+      background: var(--blue-primary-container);
+      border-radius: 12px;
+      border: 1px solid var(--blue-primary);
+      padding: 16px;
+      color: var(--blue-on-primary-container);
+    }
+    .options { display: grid; grid-template-columns: 1fr; gap: 10px; margin-top: 12px; }
+    .opt { padding: 12px 16px; border-radius: 12px; background: var(--green-primary-container); color: var(--green-on-primary-container); border: 1px solid rgba(255,255,255,0.08); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>PregunTecn – Vista previa de UI</h1>
+      <span class="badge">Minimal Tech – limpio y profesional</span>
+    </header>
+
+    <div class="card">
+      <h2>Home</h2>
+      <p>Tarjeta central con título, descripción y acciones principales.</p>
+      <div style="display:flex; gap: 12px; flex-wrap: wrap;">
+        <a class="btn btn-filled" href="#">Jugar</a>
+        <a class="btn btn-tonal" href="#">Administrar preguntas</a>
+        <a class="btn btn-outlined" href="#">Cerrar sesión</a>
+      </div>
+    </div>
+
+    <div class="row">
+      <div class="card">
+        <h2>Pantalla de Juego</h2>
+        <div class="question">
+          <strong>Pregunta 1 de 20</strong>
+          <p style="margin:8px 0 0 0;">¿Qué hace el operador == en Kotlin?</p>
+        </div>
+        <div class="options">
+          <div class="opt">Compara referencias de memoria de objetos</div>
+          <div class="opt">Asigna un valor a una variable</div>
+          <div class="opt">Compara valores estructurales (correcta)</div>
+          <div class="opt">Concatena cadenas automáticamente</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>Paleta de colores</h2>
+        <div class="palette">
+          <div class="chip">
+            <div class="swatch" style="background: var(--blue-primary);"></div>
+            <div class="label">blue_primary</div>
+          </div>
+          <div class="chip">
+            <div class="swatch" style="background: var(--blue-primary-container);"></div>
+            <div class="label">blue_primary_container</div>
+          </div>
+          <div class="chip">
+            <div class="swatch" style="background: var(--green-primary);"></div>
+            <div class="label">green_primary</div>
+          </div>
+          <div class="chip">
+            <div class="swatch" style="background: var(--green-primary-container);"></div>
+            <div class="label">green_primary_container</div>
+          </div>
+          <div class="chip">
+            <div class="swatch" style="background: var(--yellow-accent);"></div>
+            <div class="label">yellow_accent</div>
+          </div>
+          <div class="chip">
+            <div class="swatch" style="background: var(--surface);"></div>
+            <div class="label">surface</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>Lista de preguntas (Admin)</h2>
+      <p>Botones Tonal para Editar y Outlined para Eliminar dentro de tarjetas.</p>
+      <div style="display:flex; gap: 8px; flex-wrap: wrap;">
+        <a class="btn btn-tonal" href="#">Editar</a>
+        <a class="btn btn-outlined" href="#">Eliminar</a>
+        <a class="btn btn-filled" href="#">Cargar 20 preguntas</a>
+      </div>
+    </div>
+
+    <p style="opacity:.7; margin-top:20px">Nota: Esta es una vista previa estática para revisar colores y estilos aplicados; el APK compilado refleja estos cambios en las pantallas nativas.</p>
+  </div>
+</body>
+</html>
